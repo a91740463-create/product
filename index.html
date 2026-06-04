@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kaos Premium Casual - Altaf Fashion Store</title>
+
+<meta name="description" content="Kaos Premium Casual dengan bahan katun berkualitas tinggi, nyaman digunakan sehari-hari.">
+<meta name="keywords" content="kaos premium, baju casual, fashion pria, fashion wanita">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://example.com/">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#222;
+}
+
+header{
+    background:#111827;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+.store-name{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.hero{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.product-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.product-image{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:500px;
+}
+
+.product-image img{
+    width:80%;
+    max-width:450px;
+}
+
+.product-info{
+    padding:40px;
+}
+
+.product-title{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:42px;
+    color:#16a34a;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.description{
+    color:#555;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.quantity{
+    margin-bottom:25px;
+}
+
+.quantity input{
+    width:80px;
+    padding:10px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:#fff;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.features{
+    margin-top:30px;
+}
+
+.features li{
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#fff;
+    margin-top:40px;
+    border-top:1px solid #ddd;
+}
+
+@media(max-width:768px){
+    .product-card{
+        grid-template-columns:1fr;
+    }
+
+    .product-title{
+        font-size:28px;
+    }
+
+    .price{
+        font-size:34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="store-name">Altaf Fashion Store</div>
+    <p>Fashion Berkualitas untuk Gaya Sehari-hari</p>
+</header>
+
+<section class="hero">
+
+    <div class="product-card">
+
+        <div class="product-image">
+            <img src="https://via.placeholder.com/500x500?text=Produk+Baju" alt="Kaos Premium Casual">
+        </div>
+
+        <div class="product-info">
+
+            <h1 class="product-title">Kaos Premium Casual</h1>
+
+            <div class="price">Rp100.000</div>
+
+            <p class="description">
+                Kaos premium berbahan katun berkualitas tinggi yang nyaman digunakan
+                untuk aktivitas sehari-hari. Desain modern, jahitan rapi,
+                dan cocok dipadukan dengan berbagai gaya berpakaian.
+            </p>
+
+            <div class="quantity">
+                <label>Jumlah:</label><br><br>
+                <input type="number" id="qty" value="1" min="1">
+            </div>
+
+            <a href="#" class="btn" onclick="checkout()">
+                🛒 Tambah ke Keranjang & Checkout
+            </a>
+
+            <ul class="features">
+                <li>✔ Bahan Katun Premium</li>
+                <li>✔ Nyaman Dipakai Sehari-hari</li>
+                <li>✔ Jahitan Rapi dan Kuat</li>
+                <li>✔ Cocok untuk Pria dan Wanita</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p><strong>Altaf Fashion Store</strong></p>
+    <p>Email Pemesanan: maxence75@gmail.com</p>
+    <p>&copy; 2026 Altaf Fashion Store. All Rights Reserved.</p>
+</footer>
+
+<script>
+function checkout() {
+
+    const qty = document.getElementById("qty").value;
+
+    const subject = encodeURIComponent("Pesanan Kaos Premium Casual");
+
+    const body = encodeURIComponent(
+        "Halo Altaf Fashion Store,%0D%0A%0D%0A" +
+        "Saya ingin memesan:%0D%0A" +
+        "Produk: Kaos Premium Casual%0D%0A" +
+        "Jumlah: " + qty + "%0D%0A" +
+        "Harga Satuan: Rp100.000%0D%0A%0D%0A" +
+        "Mohon informasi pembayaran dan pengiriman.%0D%0A"
+    );
+
+    window.location.href =
+        "mailto:maxence75@gmail.com?subject=" +
+        subject +
+        "&body=" +
+        body;
+}
+</script>
+
+</body>
+</html>
